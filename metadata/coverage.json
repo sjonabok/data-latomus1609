@@ -1,0 +1,1595 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "archive_item": "latomus-1609-schon-newes-modelbuch-btv-1b-10526086q",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3200
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3200
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            182,
+            759,
+            1952,
+            1245
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 9,
+          "cols": 55,
+          "pitch_x": 31.77,
+          "pitch_y": 31.77,
+          "threshold": 0.875,
+          "uncertain": 117,
+          "fill": 0.471
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3253
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n2.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n3/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3186
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n3.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3327
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n4.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3348
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n6/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3354
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3344
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3341
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3351
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3331
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3331
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n12/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3344
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n12.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n13/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1669
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n13_b1",
+          "box": [
+            50,
+            119,
+            1010,
+            1586
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 113,
+          "cols": 74,
+          "pitch_x": 12.8,
+          "pitch_y": 12.8,
+          "threshold": 0.463,
+          "uncertain": 2211,
+          "fill": 0.608,
+          "grid_id": "latomus1609_13_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n14/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1677
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            41,
+            77,
+            982,
+            1549
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 85,
+          "cols": 53,
+          "pitch_x": 17.31,
+          "pitch_y": 17.31,
+          "threshold": 0.424,
+          "uncertain": 1413,
+          "fill": 0.572,
+          "grid_id": "latomus1609_14_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n15/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1655
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n15_b1",
+          "box": [
+            41,
+            102,
+            937,
+            1493
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 82,
+          "cols": 52,
+          "pitch_x": 17.1,
+          "pitch_y": 17.1,
+          "threshold": 0.451,
+          "uncertain": 1130,
+          "fill": 0.561,
+          "grid_id": "latomus1609_15_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n16/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            52,
+            105,
+            986,
+            1553
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 73,
+          "cols": 48,
+          "pitch_x": 19.79,
+          "pitch_y": 19.79,
+          "threshold": 0.463,
+          "uncertain": 1004,
+          "fill": 0.606,
+          "grid_id": "latomus1609_16_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n17/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1662
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n17_b1",
+          "box": [
+            44,
+            127,
+            934,
+            1527
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 92,
+          "cols": 59,
+          "pitch_x": 15.21,
+          "pitch_y": 15.21,
+          "threshold": 0.463,
+          "uncertain": 1226,
+          "fill": 0.551,
+          "grid_id": "latomus1609_17_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n18/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            53,
+            93,
+            987,
+            1542
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 68,
+          "cols": 44,
+          "pitch_x": 21.08,
+          "pitch_y": 21.08,
+          "threshold": 0.435,
+          "uncertain": 889,
+          "fill": 0.584,
+          "grid_id": "latomus1609_18_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n19/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1659
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            53,
+            109,
+            941,
+            1518
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 63,
+          "cols": 82,
+          "pitch_x": 10.74,
+          "pitch_y": 10.74,
+          "threshold": 0.51,
+          "uncertain": 1260,
+          "fill": 0.512,
+          "grid_id": "latomus1609_19_p1"
+        },
+        {
+          "name": "n19_b2",
+          "box": [
+            53,
+            109,
+            941,
+            1518
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 67,
+          "cols": 82,
+          "pitch_x": 10.74,
+          "pitch_y": 10.74,
+          "threshold": 0.51,
+          "uncertain": 1349,
+          "fill": 0.587,
+          "grid_id": "latomus1609_19_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n20/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n20_b1",
+          "box": [
+            55,
+            31,
+            1040,
+            1548
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 4,
+          "cols": 57,
+          "pitch_x": 17.24,
+          "pitch_y": 17.24,
+          "threshold": 0.557,
+          "uncertain": 11,
+          "fill": 0.039,
+          "grid_id": "latomus1609_20_p1"
+        },
+        {
+          "name": "n20_b2",
+          "box": [
+            55,
+            31,
+            1040,
+            1548
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 29,
+          "cols": 57,
+          "pitch_x": 17.24,
+          "pitch_y": 17.24,
+          "threshold": 0.557,
+          "uncertain": 387,
+          "fill": 0.598,
+          "grid_id": "latomus1609_20_p2"
+        },
+        {
+          "name": "n20_b3",
+          "box": [
+            55,
+            31,
+            1040,
+            1548
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 32,
+          "cols": 56,
+          "pitch_x": 17.24,
+          "pitch_y": 17.24,
+          "threshold": 0.557,
+          "uncertain": 491,
+          "fill": 0.623,
+          "grid_id": "latomus1609_20_p3"
+        },
+        {
+          "name": "n20_b4",
+          "box": [
+            55,
+            31,
+            1040,
+            1548
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 17,
+          "cols": 57,
+          "pitch_x": 17.24,
+          "pitch_y": 17.24,
+          "threshold": 0.557,
+          "uncertain": 242,
+          "fill": 0.631,
+          "grid_id": "latomus1609_20_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3324
+      ],
+      "candidates": [
+        {
+          "name": "n21_b1",
+          "box": [
+            108,
+            249,
+            1891,
+            3042
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 49,
+          "cols": 65,
+          "pitch_x": 27.31,
+          "pitch_y": 27.31,
+          "threshold": 0.443,
+          "uncertain": 595,
+          "fill": 0.576,
+          "grid_id": "latomus1609_21_p1"
+        },
+        {
+          "name": "n21_b2",
+          "box": [
+            108,
+            249,
+            1891,
+            3042
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 5,
+          "cols": 65,
+          "pitch_x": 27.31,
+          "pitch_y": 27.31,
+          "threshold": 0.443,
+          "uncertain": 28,
+          "fill": 0.658,
+          "grid_id": "latomus1609_21_p2"
+        },
+        {
+          "name": "n21_b3",
+          "box": [
+            108,
+            249,
+            1891,
+            3042
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 46,
+          "cols": 65,
+          "pitch_x": 27.31,
+          "pitch_y": 27.31,
+          "threshold": 0.443,
+          "uncertain": 633,
+          "fill": 0.565,
+          "grid_id": "latomus1609_21_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n22/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1654
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            53,
+            102,
+            990,
+            1550
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 83,
+          "cols": 51,
+          "pitch_x": 17.71,
+          "pitch_y": 17.71,
+          "threshold": 0.439,
+          "uncertain": 1204,
+          "fill": 0.603,
+          "grid_id": "latomus1609_22_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n23/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1660
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n23_b1",
+          "box": [
+            42,
+            117,
+            921,
+            1502
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 51,
+          "cols": 32,
+          "pitch_x": 26.98,
+          "pitch_y": 26.98,
+          "threshold": 0.435,
+          "uncertain": 401,
+          "fill": 0.528,
+          "grid_id": "latomus1609_23_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n24/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1667
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            47,
+            74,
+            987,
+            1543
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 109,
+          "cols": 71,
+          "pitch_x": 13.31,
+          "pitch_y": 13.31,
+          "threshold": 0.412,
+          "uncertain": 1855,
+          "fill": 0.638,
+          "grid_id": "latomus1609_24_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n25/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1662
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n25_b1",
+          "box": [
+            48,
+            104,
+            937,
+            1511
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 51,
+          "cols": 68,
+          "pitch_x": 13.16,
+          "pitch_y": 13.16,
+          "threshold": 0.486,
+          "uncertain": 847,
+          "fill": 0.578,
+          "grid_id": "latomus1609_25_p1"
+        },
+        {
+          "name": "n25_b2",
+          "box": [
+            48,
+            104,
+            937,
+            1511
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 55,
+          "cols": 68,
+          "pitch_x": 13.16,
+          "pitch_y": 13.16,
+          "threshold": 0.486,
+          "uncertain": 743,
+          "fill": 0.629,
+          "grid_id": "latomus1609_25_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n26/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1672
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            39,
+            72,
+            970,
+            1539
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 83,
+          "cols": 54,
+          "pitch_x": 17.35,
+          "pitch_y": 17.35,
+          "threshold": 0.439,
+          "uncertain": 1263,
+          "fill": 0.599,
+          "grid_id": "latomus1609_26_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n27/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1664
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n27_b1",
+          "box": [
+            44,
+            87,
+            944,
+            1485
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 81,
+          "cols": 51,
+          "pitch_x": 17.32,
+          "pitch_y": 17.32,
+          "threshold": 0.475,
+          "uncertain": 1041,
+          "fill": 0.549,
+          "grid_id": "latomus1609_27_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n28/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1671
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n28_b1",
+          "box": [
+            40,
+            73,
+            944,
+            1515
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 75,
+          "cols": 48,
+          "pitch_x": 18.6,
+          "pitch_y": 18.6,
+          "threshold": 0.404,
+          "uncertain": 1026,
+          "fill": 0.62,
+          "grid_id": "latomus1609_28_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n29/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1664
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n29_b1",
+          "box": [
+            59,
+            72,
+            950,
+            1484
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 48,
+          "cols": 59,
+          "pitch_x": 15.15,
+          "pitch_y": 15.15,
+          "threshold": 0.569,
+          "uncertain": 712,
+          "fill": 0.59,
+          "grid_id": "latomus1609_29_p1"
+        },
+        {
+          "name": "n29_b2",
+          "box": [
+            59,
+            72,
+            950,
+            1484
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 42,
+          "cols": 56,
+          "pitch_x": 15.15,
+          "pitch_y": 15.15,
+          "threshold": 0.569,
+          "uncertain": 505,
+          "fill": 0.636,
+          "grid_id": "latomus1609_29_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n30/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1667
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            0,
+            93,
+            983,
+            1565
+          ],
+          "angle": 0.09999999999999076,
+          "rows": 80,
+          "cols": 54,
+          "pitch_x": 18.37,
+          "pitch_y": 18.37,
+          "threshold": 0.471,
+          "uncertain": 1241,
+          "fill": 0.56,
+          "grid_id": "latomus1609_30_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n31/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1660
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n31_b1",
+          "box": [
+            61,
+            104,
+            965,
+            1512
+          ],
+          "angle": -0.800000000000006,
+          "rows": 86,
+          "cols": 54,
+          "pitch_x": 16.5,
+          "pitch_y": 16.5,
+          "threshold": 0.49,
+          "uncertain": 1004,
+          "fill": 0.566,
+          "grid_id": "latomus1609_31_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n32/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1662
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            66,
+            119,
+            965,
+            1553
+          ],
+          "angle": -0.250000000000008,
+          "rows": 111,
+          "cols": 71,
+          "pitch_x": 12.57,
+          "pitch_y": 12.57,
+          "threshold": 0.392,
+          "uncertain": 2213,
+          "fill": 0.596,
+          "grid_id": "latomus1609_32_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n33/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1660
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n33_b1",
+          "box": [
+            45,
+            133,
+            947,
+            1527
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 79,
+          "cols": 51,
+          "pitch_x": 17.57,
+          "pitch_y": 17.57,
+          "threshold": 0.451,
+          "uncertain": 1053,
+          "fill": 0.62,
+          "grid_id": "latomus1609_33_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n34/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1664
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            0,
+            107,
+            976,
+            1582
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 112,
+          "cols": 74,
+          "pitch_x": 13.25,
+          "pitch_y": 13.25,
+          "threshold": 0.467,
+          "uncertain": 2218,
+          "fill": 0.58,
+          "grid_id": "latomus1609_34_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n35/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1652
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n35_b1",
+          "box": [
+            71,
+            124,
+            967,
+            1512
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 40,
+          "cols": 54,
+          "pitch_x": 16.4,
+          "pitch_y": 16.4,
+          "threshold": 0.459,
+          "uncertain": 422,
+          "fill": 0.553,
+          "grid_id": "latomus1609_35_p1"
+        },
+        {
+          "name": "n35_b2",
+          "box": [
+            71,
+            124,
+            967,
+            1512
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 44,
+          "cols": 55,
+          "pitch_x": 16.4,
+          "pitch_y": 16.4,
+          "threshold": 0.459,
+          "uncertain": 478,
+          "fill": 0.558,
+          "grid_id": "latomus1609_35_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n36/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1662
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            55,
+            92,
+            993,
+            1546
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 85,
+          "cols": 54,
+          "pitch_x": 17.04,
+          "pitch_y": 17.04,
+          "threshold": 0.427,
+          "uncertain": 1549,
+          "fill": 0.546,
+          "grid_id": "latomus1609_36_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n37/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n37_b1",
+          "box": [
+            46,
+            119,
+            944,
+            1512
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 45,
+          "cols": 64,
+          "pitch_x": 13.98,
+          "pitch_y": 13.98,
+          "threshold": 0.443,
+          "uncertain": 666,
+          "fill": 0.62,
+          "grid_id": "latomus1609_37_p1"
+        },
+        {
+          "name": "n37_b2",
+          "box": [
+            46,
+            119,
+            944,
+            1512
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 53,
+          "cols": 64,
+          "pitch_x": 13.98,
+          "pitch_y": 13.98,
+          "threshold": 0.443,
+          "uncertain": 654,
+          "fill": 0.57,
+          "grid_id": "latomus1609_37_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n38/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1662
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            45,
+            97,
+            982,
+            1556
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 103,
+          "cols": 65,
+          "pitch_x": 14.24,
+          "pitch_y": 14.24,
+          "threshold": 0.451,
+          "uncertain": 1810,
+          "fill": 0.606,
+          "grid_id": "latomus1609_38_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n39/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n39_b1",
+          "box": [
+            56,
+            119,
+            957,
+            1528
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 88,
+          "cols": 57,
+          "pitch_x": 16.11,
+          "pitch_y": 16.11,
+          "threshold": 0.467,
+          "uncertain": 1140,
+          "fill": 0.595,
+          "grid_id": "latomus1609_39_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n40/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1644
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            47,
+            106,
+            974,
+            1546
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 111,
+          "cols": 75,
+          "pitch_x": 12.45,
+          "pitch_y": 12.45,
+          "threshold": 0.424,
+          "uncertain": 1946,
+          "fill": 0.644,
+          "grid_id": "latomus1609_40_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n41/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1657
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            52,
+            136,
+            936,
+            1514
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 45,
+          "cols": 61,
+          "pitch_x": 13.94,
+          "pitch_y": 13.94,
+          "threshold": 0.506,
+          "uncertain": 623,
+          "fill": 0.595,
+          "grid_id": "latomus1609_41_p1"
+        },
+        {
+          "name": "n41_b2",
+          "box": [
+            52,
+            136,
+            936,
+            1514
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 4,
+          "cols": 63,
+          "pitch_x": 13.94,
+          "pitch_y": 13.94,
+          "threshold": 0.506,
+          "uncertain": 24,
+          "fill": 0.647,
+          "grid_id": "latomus1609_41_p2"
+        },
+        {
+          "name": "n41_b3",
+          "box": [
+            52,
+            136,
+            936,
+            1514
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 45,
+          "cols": 62,
+          "pitch_x": 13.94,
+          "pitch_y": 13.94,
+          "threshold": 0.506,
+          "uncertain": 458,
+          "fill": 0.632,
+          "grid_id": "latomus1609_41_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n42/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1645
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            0,
+            93,
+            946,
+            1530
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 75,
+          "cols": 49,
+          "pitch_x": 19.19,
+          "pitch_y": 19.19,
+          "threshold": 0.455,
+          "uncertain": 1269,
+          "fill": 0.591,
+          "grid_id": "latomus1609_42_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n43/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1655
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n43_b1",
+          "box": [
+            61,
+            121,
+            952,
+            1508
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 69,
+          "cols": 45,
+          "pitch_x": 20.04,
+          "pitch_y": 20.04,
+          "threshold": 0.471,
+          "uncertain": 748,
+          "fill": 0.523,
+          "grid_id": "latomus1609_43_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n44/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1652
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            43,
+            123,
+            975,
+            1571
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 78,
+          "cols": 51,
+          "pitch_x": 18.56,
+          "pitch_y": 18.56,
+          "threshold": 0.463,
+          "uncertain": 1420,
+          "fill": 0.518,
+          "grid_id": "latomus1609_44_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n45/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1067,
+        1654
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n45_b1",
+          "box": [
+            44,
+            137,
+            924,
+            1528
+          ],
+          "angle": -0.800000000000006,
+          "rows": 88,
+          "cols": 55,
+          "pitch_x": 15.72,
+          "pitch_y": 15.72,
+          "threshold": 0.459,
+          "uncertain": 1046,
+          "fill": 0.559,
+          "grid_id": "latomus1609_45_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n46/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3300
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3307
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n48/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3300
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3334
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n50/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3300
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3331
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n52/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3307
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3327
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n53.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n54/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3219
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n54.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2134,
+        3204
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1609/n55.jpg', '/tmp/sjonabok-editions/latomus1609/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    }
+  ]
+}

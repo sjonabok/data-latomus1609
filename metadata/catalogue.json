@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-latomus1609",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10526086q",
+  "object": {
+    "code": "latomus1609",
+    "title": "Schön newes Modelbuch von sechtshundert ausserwehlten künstlichen so wol italiänischen, frantzösischen, niderländischen, engelländischen als teutschen Modeln, allen Seydenstickern, Nähterin vnd solcher Arbeit gefliessenen Weibspersohnen zu Nutz zugerichtet",
+    "author": "",
+    "publisher": "Sigismund Latomus",
+    "place": "Frankfurt am Main",
+    "year": 1609,
+    "first_edition": 1607,
+    "holder": "Bibliothèque nationale de France",
+    "accession": "btv1b10526086q",
+    "record_url": "https://gallica.bnf.fr/ark:/12148/btv1b10526086q",
+    "rights": "Public-domain designs. Source scans linked only.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 45 draft grids",
+    "work_group": "latomus-600",
+    "notes": "BnF edition of the 600-model book. Compare with the 1617 Met edition. The 1607 KB dataset is from the 180-model book."
+  },
+  "overview": {
+    "archive_page_count": 56,
+    "eligible_design_pages": 33,
+    "archive_date_as_listed": "1609"
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/latomus-1609-schon-newes-modelbuch-btv-1b-10526086q",
+      "role": "exact source scan"
+    }
+  ]
+}
