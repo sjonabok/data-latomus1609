@@ -1,6 +1,6 @@
 # Schön newes Modelbuch von sechtshundert ausserwehlten künstlichen so wol italiänischen, frantzösischen, niderländischen, engelländischen als teutschen Modeln, allen Seydenstickern, Nähterin vnd solcher Arbeit gefliessenen Weibspersohnen zu Nutz zugerichtet (1609)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-latomus1609/) contains 45 draft grids from 33 pages. The first-pass report covers all 56 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-latomus1609/) contains 45 draft grids from 33 pages. The first-pass report covers all 56 scan pages. Candidate grid fit and motif boundaries still need review.
 
 BnF edition of the 600-model book. Compare with the 1617 Met edition. The 1607 KB dataset is from the 180-model book.
 

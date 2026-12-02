@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset": "sjonabok-data-latomus1609",
+  "dataset": "data-latomus1609",
   "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10526086q",
   "object": {
     "code": "latomus1609",
